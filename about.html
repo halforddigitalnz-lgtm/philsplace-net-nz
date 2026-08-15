@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Phil Hazeldine | Nelson Wedding &amp; Event Catering + Phil's Place</title>
+<meta name="description" content="Phil Hazeldine has catered the Nelson/Tasman region for 20+ years. 1998 NZ Best Pie Maker, runner-up All Clubs NZ Chef Competition, and owner of Phil's Place at Club Waimea.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23313D48'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23F5BE0B' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;600;700;800;900&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#313D48', inkmute: '#5C6670', gold: '#F5BE0B',
+          ember: { DEFAULT: '#B54A2C', dark: '#8F3A20', light: '#D97B54' },
+          linen: { DEFAULT: '#FAF5EC', dark: '#F0E6D3' },
+          char: { DEFAULT: '#211C18', light: '#332C26' },
+        },
+        fontFamily: {
+          display: ['Bitter', 'ui-serif', 'Georgia', 'serif'],
+          body: ['"Work Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Phil Hazeldine",
+  "jobTitle": "Head Chef & Owner",
+  "image": "https://www.philsplace.net.nz/brand_assets/Phil.jpg",
+  "worksFor": [
+    { "@type": "LocalBusiness", "name": "Nelson Wedding & Event Catering" },
+    { "@type": "Restaurant", "name": "Phil's Place" }
+  ],
+  "award": "1998 NZ Best Pie Maker",
+  "url": "https://www.philsplace.net.nz/about.html"
+}
+</script>
+
+<style>
+  :root {
+    --shadow-sm: 0 1px 2px rgba(33,28,24,0.10), 0 1px 3px rgba(33,28,24,0.06);
+    --shadow-md: 0 6px 16px rgba(33,28,24,0.12), 0 2px 6px rgba(181,74,44,0.10);
+    --shadow-lg: 0 20px 40px rgba(33,28,24,0.18), 0 8px 16px rgba(49,61,72,0.10);
+    --shadow-gold: 0 6px 20px rgba(245,190,11,0.30);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Work Sans', sans-serif; color: #313D48; background: #FAF5EC; line-height: 1.7; overflow-x: hidden; }
+  h1, h2, h3, h4 { font-family: 'Bitter', serif; letter-spacing: -0.02em; line-height: 1.1; }
+  .tracking-tightest { letter-spacing: -0.03em; }
+  input, textarea, select, button { font-size: 16px; }
+
+  .docket { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%); }
+  .docket-sm { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); }
+  .docket-chip { clip-path: polygon(0 0, 100% 0, 100% 100%, 8px 100%, 0 calc(100% - 8px)); }
+
+  .btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; white-space: nowrap; font-weight: 600; transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease; }
+  .btn::after { content:''; position:absolute; inset:0; opacity:0; transition: opacity 0.25s ease; pointer-events:none; clip-path:inherit; box-shadow: var(--shadow-lg); }
+  .btn:hover { transform: translateY(-3px); }
+  .btn:hover::after { opacity: 1; }
+  .btn:active { transform: translateY(-1px) scale(0.98); }
+  .btn:focus-visible { outline: 3px solid #F5BE0B; outline-offset: 3px; }
+
+  .card-lift { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+  .card-lift:hover { transform: translateY(-6px); }
+
+  .link-underline { position: relative; }
+  .link-underline::after { content:''; position:absolute; left:0; right:100%; bottom:-2px; height:2px; background:#F5BE0B; transition: right 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+  .link-underline:hover::after { right: 0; }
+
+  .img-treat { position: relative; overflow: hidden; }
+  .img-treat img { transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); }
+  .img-treat:hover img { transform: scale(1.08); }
+
+  .reveal { opacity: 0; translate: 0 28px; transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), translate 0.8s cubic-bezier(0.16,1,0.3,1); }
+  .reveal.is-visible { opacity: 1; translate: 0 0; }
+  .stagger > *:nth-child(1) { transition-delay: 0ms; }
+  .stagger > *:nth-child(2) { transition-delay: 90ms; }
+  .stagger > *:nth-child(3) { transition-delay: 180ms; }
+  .stagger > *:nth-child(4) { transition-delay: 270ms; }
+  .stagger > *:nth-child(5) { transition-delay: 360ms; }
+  .stagger > *:nth-child(6) { transition-delay: 450ms; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .img-treat img, .btn, .card-lift, .link-underline::after, .reveal { transition: none !important; }
+    .reveal { opacity: 1; translate: none; }
+  }
+
+  #mobileMenu { transition: opacity 0.3s ease, visibility 0.3s ease; }
+  #mobileMenu[data-open="false"] { opacity: 0; visibility: hidden; pointer-events: none; }
+  #mobileMenu[data-open="true"] { opacity: 1; visibility: visible; }
+  .hamburger-line { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), opacity 0.2s ease; transform-origin: center; }
+  #menuToggle[aria-expanded="true"] .line-1 { transform: translateY(7px) rotate(45deg); }
+  #menuToggle[aria-expanded="true"] .line-2 { opacity: 0; }
+  #menuToggle[aria-expanded="true"] .line-3 { transform: translateY(-7px) rotate(-45deg); }
+</style>
+</head>
+<body class="bg-linen text-ink font-body antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="fixed top-0 left-0 right-0 z-50 bg-linen/95 backdrop-blur-sm border-b border-ink/10 transition-shadow duration-300">
+  <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-[64px] md:h-[80px]">
+      <a href="index.html" class="flex items-center shrink-0 py-2.5" aria-label="Nelson Wedding & Event Catering and Phil's Place — home">
+        <img src="brand_assets/Phils-Place-logo-190h-A.png" alt="Nelson Wedding & Event Catering" class="h-8 md:h-10 w-auto">
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-[15px]" aria-label="Primary">
+        <a href="index.html" class="link-underline text-ink">Home</a>
+        <a href="catering.html" class="link-underline text-ink">Catering</a>
+        <a href="restaurant.html" class="link-underline text-ink">Phil's Place</a>
+        <a href="about.html" class="link-underline text-ember font-semibold" aria-current="page">About</a>
+        <a href="contact.html" class="link-underline text-ink">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3 md:gap-4">
+        <a href="tel:+6435446796" class="flex items-center gap-1.5 sm:gap-2 py-3 text-ink font-mono text-sm font-medium hover:text-ember transition-colors duration-200" aria-label="Call Nelson Wedding and Event Catering, 03 544 6796">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" class="shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>03 544 6796</span>
+        </a>
+        <a href="contact.html" class="hidden sm:inline-flex btn docket-sm bg-ember text-linen px-4 py-2.5 text-sm shadow-[var(--shadow-sm)]">Get a Quote</a>
+        <button id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu" class="lg:hidden relative w-11 h-11 flex flex-col items-center justify-center gap-[5px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded">
+          <span class="hamburger-line line-1 block w-6 h-[2px] bg-ink"></span>
+          <span class="hamburger-line line-2 block w-6 h-[2px] bg-ink"></span>
+          <span class="hamburger-line line-3 block w-6 h-[2px] bg-ink"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="mobileMenu" data-open="false" class="lg:hidden fixed left-0 right-0 bottom-0 top-[64px] bg-linen z-40 overflow-y-auto">
+  <nav class="flex flex-col p-6 gap-1 text-lg font-display font-medium" aria-label="Mobile">
+    <a href="index.html" class="py-4 border-b border-ink/10">Home</a>
+    <a href="catering.html" class="py-4 border-b border-ink/10">Catering</a>
+    <a href="restaurant.html" class="py-4 border-b border-ink/10">Phil's Place</a>
+    <a href="about.html" class="py-4 border-b border-ink/10 text-ember" aria-current="page">About</a>
+    <a href="contact.html" class="py-4 border-b border-ink/10">Contact</a>
+    <a href="tel:+6435446796" class="mt-6 flex items-center gap-2 py-3 font-mono text-base text-ember font-semibold">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      03 544 6796
+    </a>
+  </nav>
+</div>
+
+<!-- ============ INTRO ============ -->
+<section class="pt-32 md:pt-44 pb-16 md:pb-24 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-[1400px] mx-auto grid lg:grid-cols-[1fr_1.2fr] gap-10 lg:gap-16 items-center">
+    <div class="reveal img-treat docket shadow-[var(--shadow-lg)] order-1 max-w-md mx-auto lg:mx-0 w-full">
+      <img src="brand_assets/Phil.jpg" alt="Portrait of chef Phil Hazeldine smiling in his white chef jacket at a carving station, vintage framed photographs on the wall behind him" class="w-full h-auto object-cover">
+    </div>
+    <div class="reveal order-2" style="transition-delay:120ms">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-ember">The Chef</span>
+      <h1 class="tracking-tightest text-4xl sm:text-5xl md:text-6xl font-bold mt-3 mb-6">Phil Hazeldine</h1>
+      <p class="text-ink/80 text-lg leading-relaxed mb-4">Phil has worked in catering since leaving school at 18, and he's still passionate about it. He's been catering the Nelson region for over 20 years — one of the most experienced marquee chefs in Nelson, and he's catered parties of up to 1,000 people.</p>
+      <p class="text-ink/80 leading-relaxed">Phil's experience means he's worked in almost every kind of venue, so he knows what setup works best for functions anywhere. That experience and planning is what makes your event go smoothly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AWARDS STRIP ============ -->
+<section class="bg-ink py-10 md:py-12">
+  <div class="stagger max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-3 gap-6 md:gap-8 text-center divide-y sm:divide-y-0 sm:divide-x divide-linen/15">
+    <div class="reveal pb-6 sm:pb-0">
+      <p class="font-display text-3xl md:text-4xl font-bold text-gold tracking-tightest">1998</p>
+      <p class="text-linen/70 text-sm mt-2">NZ Best Pie Maker</p>
+    </div>
+    <div class="reveal pb-6 sm:pb-0 pt-6 sm:pt-0">
+      <p class="font-display text-3xl md:text-4xl font-bold text-gold tracking-tightest">Runner-Up</p>
+      <p class="text-linen/70 text-sm mt-2">All Clubs NZ Chef Competition</p>
+    </div>
+    <div class="reveal pt-6 sm:pt-0">
+      <p class="font-display text-3xl md:text-4xl font-bold text-gold tracking-tightest">20+</p>
+      <p class="text-linen/70 text-sm mt-2">Years catering Nelson &amp; Tasman</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="py-20 md:py-28 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+    <div class="reveal order-2 lg:order-1">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-ember">Awards &amp; Craft</span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tightest mt-3 mb-6">Still Chasing the Craft</h2>
+      <p class="text-ink/80 leading-relaxed mb-4">Demonstrating his passion and innovation for food, Phil has picked up a few awards over the years. In 1998 he won NZ Best Pie Maker, and was runner-up in the All Clubs NZ Chef Competition a few years later. More recently, Phil's been involved with Fish &amp; Game, helping develop a game bird night held every August.</p>
+      <p class="text-ink/80 leading-relaxed">Keeping up with food trends matters to Phil — he loves creating his own dishes. When he's not in the kitchen, you'll find him outdoors: hunting, gathering, fishing. Drag racing and old-school muscle cars are a passion too, and he's played soccer for most of his life.</p>
+    </div>
+    <div class="reveal order-1 lg:order-2 grid grid-cols-2 gap-3 md:gap-4" style="transition-delay:120ms">
+      <div class="img-treat docket-sm shadow-[var(--shadow-md)] aspect-[3/4] col-span-2"><img src="brand_assets/phils-place-28.jpg" alt="Close-up of a chef's hands seasoning a dish, sprinkling salt with shallow depth of field" class="w-full h-full object-cover"></div>
+      <div class="img-treat docket-sm shadow-[var(--shadow-md)] aspect-square"><img src="brand_assets/phils-place-27.jpg" alt="Phil Hazeldine serving at a live carving station with guests gathered nearby" class="w-full h-full object-cover"></div>
+      <div class="img-treat docket-sm shadow-[var(--shadow-md)] aspect-square"><img src="brand_assets/phils-place-20.jpg" alt="Phil Hazeldine and a colleague at a catering display booth with an elegant table setting" class="w-full h-full object-cover"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="relative py-20 md:py-28 px-4 sm:px-6 lg:px-8 overflow-hidden bg-char">
+  <div class="absolute inset-0 opacity-[0.06]" style="background-image: radial-gradient(circle at 20% 30%, #F5BE0B 0%, transparent 40%), radial-gradient(circle at 80% 70%, #B54A2C 0%, transparent 40%);"></div>
+  <div class="reveal relative max-w-3xl mx-auto text-center">
+    <h2 class="text-linen text-3xl sm:text-4xl md:text-5xl font-bold tracking-tightest mb-5">Taste it for yourself</h2>
+    <p class="text-linen/80 text-lg mb-10 max-w-xl mx-auto">Book your event with Phil, or come find him at Club Waimea.</p>
+    <div class="grid sm:grid-cols-2 gap-4 max-w-xl mx-auto">
+      <a href="catering.html" class="btn docket bg-ember text-linen px-6 py-4 shadow-[var(--shadow-sm)]">Wedding &amp; Event Catering</a>
+      <a href="restaurant.html" class="btn docket bg-transparent border-2 border-linen/40 text-linen px-6 py-4 hover:bg-linen/10 hover:border-linen">Visit Phil's Place</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-char text-linen border-t border-linen/10">
+  <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid md:grid-cols-4 gap-10 md:gap-8 pb-12">
+      <div class="md:col-span-1">
+        <img src="brand_assets/Phils-Place-logo-190h-A.png" alt="Nelson Wedding & Event Catering" class="h-9 w-auto mb-4 bg-linen p-2 docket-sm">
+        <p class="text-linen/60 text-sm leading-relaxed">One chef, two ways to enjoy his cooking, across Nelson &amp; Tasman.</p>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Catering</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="tel:+6435446796" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">03 544 6796</a></li>
+          <li><a href="tel:+64274100152" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">027 4100 152 (Phil, mobile)</a></li>
+          <li class="text-linen/60 py-1.5">Nelson Wedding Catering<br>P.O. Box 3845, Richmond</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Phil's Place</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="tel:+6435439179" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">03 543 9179 (Club Waimea)</a></li>
+          <li class="text-linen/60 py-1.5">345 Queen Street, Richmond</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Site</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="index.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">Home</a></li>
+          <li><a href="catering.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">Catering</a></li>
+          <li><a href="contact.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">Contact &amp; Quotes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-dashed border-linen/20"></div>
+    <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-linen/50 text-xs font-mono">
+      <p>&copy; 2026 Nelson Wedding &amp; Event Catering &amp; Phil's Place. Richmond, Nelson/Tasman, NZ.</p>
+      <p>Site by design — content and photography by Phil Hazeldine</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+    menuToggle.setAttribute('aria-expanded', String(!isOpen));
+    mobileMenu.setAttribute('data-open', String(!isOpen));
+    document.body.style.overflow = isOpen ? '' : 'hidden';
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuToggle.setAttribute('aria-expanded', 'false');
+    mobileMenu.setAttribute('data-open', 'false');
+    document.body.style.overflow = '';
+  }));
+
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('shadow-[0_2px_16px_rgba(33,28,24,0.08)]', window.scrollY > 8);
+  }, { passive: true });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+</script>
+</body>
+</html>

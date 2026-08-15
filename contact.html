@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; Get a Quote | Nelson Wedding &amp; Event Catering + Phil's Place</title>
+<meta name="description" content="Request a catering quote or send a general enquiry to Nelson Wedding & Event Catering (03 544 6796) or Phil's Place at Club Waimea (03 543 9179), Richmond.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23313D48'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23F5BE0B' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;600;700;800;900&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#313D48', inkmute: '#5C6670', gold: '#F5BE0B',
+          ember: { DEFAULT: '#B54A2C', dark: '#8F3A20', light: '#D97B54' },
+          linen: { DEFAULT: '#FAF5EC', dark: '#F0E6D3' },
+          char: { DEFAULT: '#211C18', light: '#332C26' },
+        },
+        fontFamily: {
+          display: ['Bitter', 'ui-serif', 'Georgia', 'serif'],
+          body: ['"Work Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Nelson Wedding & Event Catering",
+  "telephone": "+64-3-544-6796",
+  "address": { "@type": "PostalAddress", "postOfficeBoxNumber": "3845", "addressLocality": "Richmond", "addressRegion": "Tasman", "addressCountry": "NZ" },
+  "url": "https://www.philsplace.net.nz/contact.html"
+}
+</script>
+
+<style>
+  :root {
+    --shadow-sm: 0 1px 2px rgba(33,28,24,0.10), 0 1px 3px rgba(33,28,24,0.06);
+    --shadow-md: 0 6px 16px rgba(33,28,24,0.12), 0 2px 6px rgba(181,74,44,0.10);
+    --shadow-lg: 0 20px 40px rgba(33,28,24,0.18), 0 8px 16px rgba(49,61,72,0.10);
+    --shadow-gold: 0 6px 20px rgba(245,190,11,0.30);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Work Sans', sans-serif; color: #313D48; background: #FAF5EC; line-height: 1.7; overflow-x: hidden; }
+  h1, h2, h3, h4 { font-family: 'Bitter', serif; letter-spacing: -0.02em; line-height: 1.1; }
+  .tracking-tightest { letter-spacing: -0.03em; }
+  input, textarea, select, button { font-size: 16px; }
+
+  .docket { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%); }
+  .docket-sm { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%); }
+  .docket-chip { clip-path: polygon(0 0, 100% 0, 100% 100%, 8px 100%, 0 calc(100% - 8px)); }
+
+  .btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; white-space: nowrap; font-weight: 600; transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease; }
+  .btn::after { content:''; position:absolute; inset:0; opacity:0; transition: opacity 0.25s ease; pointer-events:none; clip-path:inherit; box-shadow: var(--shadow-lg); }
+  .btn:hover { transform: translateY(-3px); }
+  .btn:hover::after { opacity: 1; }
+  .btn:active { transform: translateY(-1px) scale(0.98); }
+  .btn:focus-visible { outline: 3px solid #F5BE0B; outline-offset: 3px; }
+  .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+  .link-underline { position: relative; }
+  .link-underline::after { content:''; position:absolute; left:0; right:100%; bottom:-2px; height:2px; background:#F5BE0B; transition: right 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+  .link-underline:hover::after { right: 0; }
+
+  .reveal { opacity: 0; translate: 0 28px; transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), translate 0.8s cubic-bezier(0.16,1,0.3,1); }
+  .reveal.is-visible { opacity: 1; translate: 0 0; }
+  .stagger > *:nth-child(1) { transition-delay: 0ms; }
+  .stagger > *:nth-child(2) { transition-delay: 90ms; }
+  .stagger > *:nth-child(3) { transition-delay: 180ms; }
+  .stagger > *:nth-child(4) { transition-delay: 270ms; }
+  .stagger > *:nth-child(5) { transition-delay: 360ms; }
+  .stagger > *:nth-child(6) { transition-delay: 450ms; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn, .link-underline::after, .reveal { transition: none !important; }
+    .reveal { opacity: 1; translate: none; }
+  }
+
+  #mobileMenu { transition: opacity 0.3s ease, visibility 0.3s ease; }
+  #mobileMenu[data-open="false"] { opacity: 0; visibility: hidden; pointer-events: none; }
+  #mobileMenu[data-open="true"] { opacity: 1; visibility: visible; }
+  .hamburger-line { transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), opacity 0.2s ease; transform-origin: center; }
+  #menuToggle[aria-expanded="true"] .line-1 { transform: translateY(7px) rotate(45deg); }
+  #menuToggle[aria-expanded="true"] .line-2 { opacity: 0; }
+  #menuToggle[aria-expanded="true"] .line-3 { transform: translateY(-7px) rotate(-45deg); }
+
+  /* Form fields */
+  .field-label { display: block; font-weight: 600; font-size: 0.875rem; color: #313D48; margin-bottom: 0.4rem; }
+  .field-input {
+    width: 100%; padding: 0.85em 1em; background: #fff; border: 1.5px solid rgba(49,61,72,0.18);
+    border-radius: 4px; color: #313D48; transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .field-input:hover { border-color: rgba(49,61,72,0.32); }
+  .field-input:focus { outline: none; border-color: #B54A2C; box-shadow: 0 0 0 3px rgba(181,74,44,0.15); }
+  .field-input::placeholder { color: rgba(49,61,72,0.4); }
+  textarea.field-input { resize: vertical; min-height: 100px; }
+
+  .form-msg { transition: opacity 0.3s ease, transform 0.3s ease; }
+</style>
+</head>
+<body class="bg-linen text-ink font-body antialiased">
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="fixed top-0 left-0 right-0 z-50 bg-linen/95 backdrop-blur-sm border-b border-ink/10 transition-shadow duration-300">
+  <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-[64px] md:h-[80px]">
+      <a href="index.html" class="flex items-center shrink-0 py-2.5" aria-label="Nelson Wedding & Event Catering and Phil's Place — home">
+        <img src="brand_assets/Phils-Place-logo-190h-A.png" alt="Nelson Wedding & Event Catering" class="h-8 md:h-10 w-auto">
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-[15px]" aria-label="Primary">
+        <a href="index.html" class="link-underline text-ink">Home</a>
+        <a href="catering.html" class="link-underline text-ink">Catering</a>
+        <a href="restaurant.html" class="link-underline text-ink">Phil's Place</a>
+        <a href="about.html" class="link-underline text-ink">About</a>
+        <a href="contact.html" class="link-underline text-ember font-semibold" aria-current="page">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3 md:gap-4">
+        <a href="tel:+6435446796" class="flex items-center gap-1.5 sm:gap-2 py-3 text-ink font-mono text-sm font-medium hover:text-ember transition-colors duration-200" aria-label="Call Nelson Wedding and Event Catering, 03 544 6796">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" class="shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>03 544 6796</span>
+        </a>
+        <a href="#catering-form" class="hidden sm:inline-flex btn docket-sm bg-ember text-linen px-4 py-2.5 text-sm shadow-[var(--shadow-sm)]">Get a Quote</a>
+        <button id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu" class="lg:hidden relative w-11 h-11 flex flex-col items-center justify-center gap-[5px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded">
+          <span class="hamburger-line line-1 block w-6 h-[2px] bg-ink"></span>
+          <span class="hamburger-line line-2 block w-6 h-[2px] bg-ink"></span>
+          <span class="hamburger-line line-3 block w-6 h-[2px] bg-ink"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="mobileMenu" data-open="false" class="lg:hidden fixed left-0 right-0 bottom-0 top-[64px] bg-linen z-40 overflow-y-auto">
+  <nav class="flex flex-col p-6 gap-1 text-lg font-display font-medium" aria-label="Mobile">
+    <a href="index.html" class="py-4 border-b border-ink/10">Home</a>
+    <a href="catering.html" class="py-4 border-b border-ink/10">Catering</a>
+    <a href="restaurant.html" class="py-4 border-b border-ink/10">Phil's Place</a>
+    <a href="about.html" class="py-4 border-b border-ink/10">About</a>
+    <a href="contact.html" class="py-4 border-b border-ink/10 text-ember" aria-current="page">Contact</a>
+    <a href="tel:+6435446796" class="mt-6 flex items-center gap-2 py-3 font-mono text-base text-ember font-semibold">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      03 544 6796
+    </a>
+  </nav>
+</div>
+
+<!-- ============ INTRO ============ -->
+<section class="pt-32 md:pt-44 pb-12 md:pb-16 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-[1400px] mx-auto text-center">
+    <span class="font-mono text-xs tracking-[0.2em] uppercase text-ember">Get In Touch</span>
+    <h1 class="tracking-tightest text-4xl sm:text-5xl md:text-6xl font-bold mt-3 mb-5">Let's Talk</h1>
+    <p class="text-ink/70 text-lg max-w-2xl mx-auto">Planning a wedding or event, or want to book a table at Phil's Place? Call, email, or use the forms below — whichever's easiest.</p>
+  </div>
+</section>
+
+<!-- ============ QUICK NAP CARDS ============ -->
+<section class="px-4 sm:px-6 lg:px-8 pb-16 md:pb-24">
+  <div class="stagger max-w-[1400px] mx-auto grid md:grid-cols-2 gap-6 md:gap-8">
+    <div class="reveal docket bg-ink text-linen p-7 md:p-9 shadow-[var(--shadow-md)]">
+      <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-gold mb-2">Catering</p>
+      <h2 class="text-2xl font-bold mb-4">Wedding &amp; Event Catering</h2>
+      <p class="text-linen/75 mb-6 leading-relaxed">For your wedding or event catering needs, call, email, or fill out the quote form below.</p>
+      <div class="space-y-1 text-sm">
+        <a href="tel:+6435446796" class="inline-flex items-center gap-2 py-2 hover:text-gold transition-colors duration-200 font-mono text-base font-semibold">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          03 544 6796
+        </a><br>
+        <a href="tel:+64274100152" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">027 4100 152 (Phil, mobile)</a><br>
+        <p class="text-linen/60 py-2">Nelson Wedding Catering<br>P.O. Box 3845, Richmond</p>
+      </div>
+    </div>
+
+    <div class="reveal docket bg-ink text-linen p-7 md:p-9 shadow-[var(--shadow-md)]">
+      <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-gold mb-2">Phil's Place</p>
+      <h2 class="text-2xl font-bold mb-4">Buffet &amp; À La Carte, Club Waimea</h2>
+      <p class="text-linen/75 mb-6 leading-relaxed">Book your table, or ask about hosting a function at Club Waimea.</p>
+      <div class="space-y-1 text-sm">
+        <a href="tel:+6435439179" class="inline-flex items-center gap-2 py-2 hover:text-gold transition-colors duration-200 font-mono text-base font-semibold">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          03 543 9179
+        </a><br>
+        <p class="text-linen/60 py-2">345 Queen Street, Richmond</p>
+        <p class="text-linen/60 font-mono text-xs py-2">Buffet: Sat, from 5.30pm<br>À La Carte: Thu–Sun, from 5.30pm</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATERING QUOTE FORM ============ -->
+<section id="catering-form" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-linen-dark scroll-mt-24">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal mb-10">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-ember">Catering Quote Request</span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tightest mt-3 mb-4">Tell Us About Your Event</h2>
+      <p class="text-ink/70">The more detail you give us, the more accurate your quote. Every field but contact details is optional — send what you know and we'll fill in the rest together.</p>
+    </div>
+
+    <!-- TODO: wire this form to a real backend (Formspree, Netlify Forms, a custom email API, etc.)
+         before launch. It currently only runs client-side and does not send anywhere. -->
+    <form id="cateringForm" data-form-name="Catering Quote Request" class="docket bg-white p-6 md:p-10 shadow-[var(--shadow-lg)]" action="#" method="POST">
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label for="c-name" class="field-label">Name *</label>
+          <input id="c-name" name="name" type="text" required class="field-input" placeholder="Jane Smith">
+        </div>
+        <div>
+          <label for="c-email" class="field-label">Email *</label>
+          <input id="c-email" name="email" type="email" required class="field-input" placeholder="jane@example.com">
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label for="c-phone" class="field-label">Phone *</label>
+          <input id="c-phone" name="phone" type="tel" required class="field-input" placeholder="021 123 4567">
+        </div>
+        <div>
+          <label for="c-date" class="field-label">Event date</label>
+          <input id="c-date" name="event_date" type="date" class="field-input">
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label for="c-guests" class="field-label">Guest count</label>
+          <input id="c-guests" name="guest_count" type="number" min="1" max="1000" class="field-input" placeholder="e.g. 80">
+        </div>
+        <div>
+          <label for="c-venue" class="field-label">Venue / location</label>
+          <input id="c-venue" name="venue" type="text" class="field-input" placeholder="e.g. Rabbit Island, or your address">
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label for="c-style" class="field-label">Buffet or set menu?</label>
+          <select id="c-style" name="menu_style" class="field-input">
+            <option value="">Not sure yet</option>
+            <option value="buffet">Buffet</option>
+            <option value="set_menu">Set menu</option>
+            <option value="either">Either works</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-budget" class="field-label">Budget range</label>
+          <select id="c-budget" name="budget_range" class="field-input">
+            <option value="">Prefer to discuss</option>
+            <option value="under-2000">Under $2,000</option>
+            <option value="2000-5000">$2,000 – $5,000</option>
+            <option value="5000-10000">$5,000 – $10,000</option>
+            <option value="10000-plus">$10,000+</option>
+          </select>
+        </div>
+      </div>
+      <div class="mb-5">
+        <label for="c-dietary" class="field-label">Dietary needs</label>
+        <input id="c-dietary" name="dietary" type="text" class="field-input" placeholder="e.g. 2 vegan, 1 gluten-free, no shellfish">
+      </div>
+      <div class="mb-6">
+        <label for="c-details" class="field-label">Anything else?</label>
+        <textarea id="c-details" name="details" class="field-input" rows="4" placeholder="Tell us about your event — the more we know, the better the quote."></textarea>
+      </div>
+      <button type="submit" class="btn docket bg-ember text-linen px-8 py-4 w-full sm:w-auto shadow-[var(--shadow-sm)]">Request My Quote</button>
+      <div class="form-msg mt-5 opacity-0 pointer-events-none" data-role="msg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GENERAL ENQUIRY FORM ============ -->
+<section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-2xl mx-auto">
+    <div class="reveal mb-10">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-ember">General Enquiry</span>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tightest mt-3 mb-4">Just a Quick Question?</h2>
+      <p class="text-ink/70">For anything that isn't a catering quote — bookings, functions, or anything else.</p>
+    </div>
+
+    <!-- TODO: wire this form to a real backend before launch. Client-side only, does not send anywhere. -->
+    <form id="generalForm" data-form-name="General Enquiry" class="docket bg-white p-6 md:p-10 shadow-[var(--shadow-lg)]" action="#" method="POST">
+      <div class="grid sm:grid-cols-2 gap-5 mb-5">
+        <div>
+          <label for="g-name" class="field-label">Name *</label>
+          <input id="g-name" name="name" type="text" required class="field-input" placeholder="Jane Smith">
+        </div>
+        <div>
+          <label for="g-email" class="field-label">Email *</label>
+          <input id="g-email" name="email" type="email" required class="field-input" placeholder="jane@example.com">
+        </div>
+      </div>
+      <div class="mb-5">
+        <label for="g-about" class="field-label">I'm enquiring about</label>
+        <select id="g-about" name="topic" class="field-input">
+          <option value="catering">Wedding &amp; event catering</option>
+          <option value="restaurant">Phil's Place restaurant</option>
+          <option value="other">Something else</option>
+        </select>
+      </div>
+      <div class="mb-6">
+        <label for="g-message" class="field-label">Message *</label>
+        <textarea id="g-message" name="message" required class="field-input" rows="4" placeholder="How can we help?"></textarea>
+      </div>
+      <button type="submit" class="btn docket bg-ink text-linen px-8 py-4 w-full sm:w-auto shadow-[var(--shadow-sm)]">Send Message</button>
+      <div class="form-msg mt-5 opacity-0 pointer-events-none" data-role="msg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-char text-linen">
+  <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid md:grid-cols-4 gap-10 md:gap-8 pb-12">
+      <div class="md:col-span-1">
+        <img src="brand_assets/Phils-Place-logo-190h-A.png" alt="Nelson Wedding & Event Catering" class="h-9 w-auto mb-4 bg-linen p-2 docket-sm">
+        <p class="text-linen/60 text-sm leading-relaxed">One chef, two ways to enjoy his cooking, across Nelson &amp; Tasman.</p>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Catering</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="tel:+6435446796" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">03 544 6796</a></li>
+          <li><a href="tel:+64274100152" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">027 4100 152 (Phil, mobile)</a></li>
+          <li class="text-linen/60 py-1.5">Nelson Wedding Catering<br>P.O. Box 3845, Richmond</li>
+          <li><a href="catering.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">View catering →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Phil's Place</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="tel:+6435439179" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">03 543 9179 (Club Waimea)</a></li>
+          <li class="text-linen/60 py-1.5">345 Queen Street, Richmond</li>
+          <li><a href="restaurant.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">View restaurant →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs tracking-[0.2em] uppercase text-gold mb-1">Site</h3>
+        <ul class="text-linen/80 text-sm">
+          <li><a href="index.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">Home</a></li>
+          <li><a href="about.html" class="inline-block py-2.5 hover:text-gold transition-colors duration-200">About Phil</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-dashed border-linen/20"></div>
+    <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-linen/50 text-xs font-mono">
+      <p>&copy; 2026 Nelson Wedding &amp; Event Catering &amp; Phil's Place. Richmond, Nelson/Tasman, NZ.</p>
+      <p>Site by design — content and photography by Phil Hazeldine</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+    menuToggle.setAttribute('aria-expanded', String(!isOpen));
+    mobileMenu.setAttribute('data-open', String(!isOpen));
+    document.body.style.overflow = isOpen ? '' : 'hidden';
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuToggle.setAttribute('aria-expanded', 'false');
+    mobileMenu.setAttribute('data-open', 'false');
+    document.body.style.overflow = '';
+  }));
+
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('shadow-[0_2px_16px_rgba(33,28,24,0.08)]', window.scrollY > 8);
+  }, { passive: true });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  // Forms are not wired to a real backend yet (see TODO comments above each
+  // <form>). Intercept submission and tell the visitor honestly what to do
+  // instead, rather than a silent no-op or a fake "success" claim.
+  function handlePlaceholderSubmit(form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      const msg = form.querySelector('[data-role="msg"]');
+      const formName = form.dataset.formName || 'this form';
+      btn.disabled = true;
+      msg.innerHTML = `
+        <div class="docket-sm bg-gold/15 border border-gold/40 px-5 py-4 text-sm text-ink/85 leading-relaxed">
+          <strong>Thanks — got your details for "${formName}."</strong>
+          This form isn't connected to email yet in the current build, so nothing was actually sent.
+          For now, please call <a href="tel:+6435446796" class="text-ember font-semibold hover:underline">03 544 6796</a>
+          and we'll follow up personally.
+        </div>`;
+      msg.classList.remove('opacity-0', 'pointer-events-none');
+      msg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  }
+  handlePlaceholderSubmit(document.getElementById('cateringForm'));
+  handlePlaceholderSubmit(document.getElementById('generalForm'));
+</script>
+</body>
+</html>
